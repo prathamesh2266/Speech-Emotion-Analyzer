@@ -99,12 +99,24 @@ Building the model was a challenging task as it involved lot of trail and error 
 
 ## Acknowledgements
 
-This project is originally based on [Speech Emotion Analyzer](https://github.com/MiteshPuthran/Speech-Emotion-Analyzer) by [MiteshPuthran](https://github.com/MiteshPuthran).
+This project is based on the original [Speech Emotion Analyzer](https://github.com/MiteshPuthran/Speech-Emotion-Analyzer) developed by **Mitesh Puthran**.
 
-I would like to acknowledge the original author for providing the initial implementation and inspiration for this project.
+I would like to acknowledge the original author for providing the initial implementation and making it available under the MIT License.
 
-I have further modified and enhanced the project by developing a GUI, making improvements to the existing implementation, and configuring the environment for a smoother user experience.
+### My Contributions
+- Developed and integrated a graphical user interface (GUI).
+- Modified and enhanced the original implementation.
+- Improved the project setup and environment configuration.
+- Made changes to provide a smoother user experience.
 
-**Original Repository:** https://github.com/MiteshPuthran/Speech-Emotion-Analyzer
+### License
 
-**Modifications and Enhancements:** Prathamesh Patil
+This project retains the original MIT License.
+
+Original Copyright:
+Copyright (c) 2018 Mitesh Puthran
+
+Additional modifications and original contributions:
+Prathamesh Patil (2026)
+
+See the [LICENSE](LICENSE) file for complete license details.
