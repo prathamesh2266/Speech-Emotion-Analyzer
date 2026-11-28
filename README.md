@@ -95,3 +95,16 @@ The audio contained a male voice which said **"This coffee sucks"** in a angry t
 
 ## Conclusion
 Building the model was a challenging task as it involved lot of trail and error methods, tuning etc. The model is very well trained to distinguish between male and female voices and it distinguishes with 100% accuracy. The model was tuned to detect emotions with more than 70% accuracy. Accuracy can be increased by including more audio files for training.
+
+
+## Acknowledgements
+
+This project is originally based on [Speech Emotion Analyzer](https://github.com/MiteshPuthran/Speech-Emotion-Analyzer) by [MiteshPuthran](https://github.com/MiteshPuthran).
+
+I would like to acknowledge the original author for providing the initial implementation and inspiration for this project.
+
+I have further modified and enhanced the project by developing a GUI, making improvements to the existing implementation, and configuring the environment for a smoother user experience.
+
+**Original Repository:** https://github.com/MiteshPuthran/Speech-Emotion-Analyzer
+
+**Modifications and Enhancements:** Prathamesh Patil
